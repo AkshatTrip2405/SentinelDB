@@ -1,16 +1,54 @@
-# React + Vite
+SentinelDB: IAM & Audit Monitor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SentinelDB is a cybersecurity simulation platform demonstrating Identity & Access Management (IAM) and Database Security Monitoring. It provides a visual way to understand how organizations protect sensitive data through role-based access and real-time behavioral analysis.
 
-Currently, two official plugins are available:
+🛡️ Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+"SentinelDB is a cybersecurity simulation platform demonstrating Identity & Access Management (IAM) and Database Security Monitoring. It features role-based access control, real-time audit logging, data sensitivity tagging, and an automated threat detection engine that instantly flags suspicious, high-volume access to sensitive patient records."
 
-## React Compiler
+✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Role-Based Access Control (RBAC): Simulate different user identities (Doctor, Admin, Guest) and observe how the system tracks their specific actions.
 
-## Expanding the ESLint configuration
+Real-time Audit logging: Every interaction with the database is recorded with a timestamp, user ID, and classification level.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Data Sensitivity Tiers: Records are categorized (Standard, Sensitive, Highly Sensitive) to demonstrate tiered security protocols.
+
+Anomaly Detection Engine: A built-in security monitor that triggers alerts when it detects potential data scraping or unauthorized bulk access.
+
+🚀 Tech Stack
+
+React: For a dynamic, state-driven user interface.
+
+Tailwind CSS (v4): For modern, responsive styling.
+
+Lucide React: For clear, professional iconography.
+
+Vite: For a fast and optimized development environment.
+
+💻 Installation & Setup
+
+To run this project locally, follow these steps:
+
+Clone the repository:
+
+git clone [https://github.com/your-username/my-security-project.git](https://github.com/your-username/my-security-project.git)
+
+
+Install dependencies:
+
+npm install
+
+
+Run the development server:
+
+npm run dev
+
+
+🔐 Security Concepts Demonstrated
+
+Least Privilege: Ensuring users only have access to what is necessary for their role.
+
+Continuous Auditing: Maintaining a tamper-evident record of all system interactions.
+
+Behavioral Monitoring: Identifying security threats based on user behavior patterns rather than just static rules.
